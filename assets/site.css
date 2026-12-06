@@ -210,3 +210,47 @@ footer { background: var(--night); color: #b9bfdc; padding: clamp(48px, 6vw, 80p
   .hero .crew { width: 106%; max-width: none; margin-left: -3%; }
   .nav { gap: 16px; }
 }
+
+/* ---------- two games, store buttons, numbers (6 Dec 2026) ---------- */
+.game + .game { margin-top: clamp(72px, 10vw, 136px); }
+.game.flip { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
+.game.flip .art { order: 2; }
+.chip.soon::before { background: #f2a516; box-shadow: 0 0 0 4px rgba(242, 165, 22, 0.2); }
+a.store { transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease; box-shadow: 0 10px 24px -12px rgba(18, 23, 74, 0.7); }
+a.store:hover { text-decoration: none; background: #1c2368; transform: translateY(-1px); }
+a.store b::after { content: " →"; font-weight: 600; opacity: 0.8; }
+.store.soon { background: var(--white); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
+.store.soon small { opacity: 0.6; }
+.titled { display: flex; align-items: center; gap: 18px; margin: 18px 0 16px; }
+.titled h3 { margin: 0; }
+.app-icon { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 14px 28px -14px rgba(18, 23, 74, 0.55), 0 0 0 1px rgba(18, 23, 74, 0.06); flex: none; }
+.titled.big { gap: 22px; margin: 0 0 22px; }
+.titled.big .app-icon { width: clamp(84px, 9vw, 112px); height: clamp(84px, 9vw, 112px); border-radius: clamp(20px, 2.2vw, 26px); }
+.phone video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 36px; background: #9fd8ee; }
+.g-hero.ll { background: linear-gradient(180deg, #e3f4fb 0%, #f3fafd 60%, #fff 100%); }
+.g-hero.ll h1 { position: static; width: auto; height: auto; overflow: visible; clip-path: none; font-size: clamp(40px, 5.6vw, 72px); }
+.numbers { padding: clamp(44px, 6vw, 72px) 0; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stat { padding: clamp(22px, 3vw, 34px) 12px; text-align: center; }
+.stat + .stat { border-left: 1px solid var(--line); }
+.stat b { display: block; color: var(--ink); font-size: clamp(40px, 5.4vw, 68px); font-weight: 800; letter-spacing: -0.045em; line-height: 1; }
+.stat span { display: block; margin-top: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.cast.four { grid-template-columns: repeat(4, 1fr); max-width: 980px; margin: 0 auto; }
+.ports.six { grid-template-columns: repeat(3, 1fr); max-width: 980px; margin: 0 auto; }
+@media (max-width: 900px) {
+  .game.flip { grid-template-columns: 1fr; }
+  .game.flip .art { order: -1; }
+  .cast.four { grid-template-columns: repeat(2, 1fr); }
+  .cast.four .member:last-child { grid-column: auto; max-width: none; margin: 0; }
+  .ports.six { grid-template-columns: 1fr 1fr; }
+}
+.nav a { white-space: nowrap; }
+@media (max-width: 560px) {
+  .stats { grid-template-columns: 1fr 1fr; }
+  .stat:nth-child(3) { border-left: 0; }
+  .stat:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .hero .crew { width: 170%; max-width: none; margin-left: -35%; }
+  .titled h3 { font-size: 34px; }
+  /* a game page with four links keeps three on a phone: the airports are one scroll below the crew */
+  .nav:has(a:nth-child(4)) a:nth-child(3) { display: none; }
+}

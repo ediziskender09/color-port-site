@@ -21,7 +21,7 @@
     <nav class="nav" aria-label="Main">
       <a href="/#games">Games</a>
       <a href="/color-port/">Color Port</a>
-      <a href="mailto:support@glint.gs">Support</a>
+      <a href="/landing-lines/">Landing Lines</a>
     </nav>
   </div>
 </header>
@@ -29,14 +29,15 @@
 <main id="main" class="doc">
 <p class="eyebrow">Glint Games</p>
 <h1>Privacy</h1>
-<p class="date">Last updated: 26 November 2026</p>
+<p class="date">Last updated: 6 December 2026</p>
 
-<div class="note"><p><strong>The short version:</strong> we collect as little as we can. Our first game sends only usage and crash data that help us fix bugs and keep levels fair (no name, no contact details, no advertising ID), and this website uses no cookies and no analytics.</p></div>
+<div class="note"><p><strong>The short version:</strong> we collect as little as we can. Our games never ask for your name or contact details, and this website uses no cookies and no analytics. What each game measures, and why, is written in its own privacy policy, in plain words.</p></div>
 
 <h2>Our games</h2>
 <p>Each game has its own privacy policy, because each one may work differently.</p>
 <ul>
 <li><a href="/color-port/privacy/">Color Port privacy policy</a> (English and Türkçe)</li>
+<li><a href="/landing-lines/privacy/">Landing Lines privacy policy</a> (English and Türkçe)</li>
 </ul>
 
 <h2>This website</h2>
@@ -60,16 +61,18 @@
       <nav aria-label="Footer">
         <a href="/#about">About</a>
         <a href="/color-port/">Color Port</a>
+        <a href="/landing-lines/">Landing Lines</a>
         <a href="/privacy/">Privacy</a>
         <a href="mailto:support@glint.gs">support@glint.gs</a>
       </nav>
     </div>
     <div class="legal">
       <span>© 2026 Glint Games. All rights reserved.</span>
-      <a href="/color-port/privacy/" style="color:inherit">Color Port privacy policy</a>
+      <span><a href="/color-port/privacy/" style="color:inherit">Color Port privacy policy</a> · <a href="/landing-lines/privacy/" style="color:inherit">Landing Lines privacy policy</a></span>
     </div>
   </div>
 </footer>
-<script>(() => { const els = document.querySelectorAll('.rise'); if (!('IntersectionObserver' in window)) { els.forEach((e) => e.classList.add('in')); return; } const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' }); els.forEach((e) => io.observe(e)); })();</script>
+<script>(() => { const els = document.querySelectorAll('.rise'); if (!('IntersectionObserver' in window)) { els.forEach((e) => e.classList.add('in')); return; } const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' }); els.forEach((e) => io.observe(e)); })();
+(() => { if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('video[autoplay]').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }); })();</script>
 </body>
 </html>
